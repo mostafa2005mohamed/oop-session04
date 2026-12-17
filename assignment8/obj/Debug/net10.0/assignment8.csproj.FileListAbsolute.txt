@@ -1,0 +1,15 @@
+D:\back end.net\assignment8\assignment8\bin\Debug\net10.0\assignment8.exe
+D:\back end.net\assignment8\assignment8\bin\Debug\net10.0\assignment8.deps.json
+D:\back end.net\assignment8\assignment8\bin\Debug\net10.0\assignment8.runtimeconfig.json
+D:\back end.net\assignment8\assignment8\bin\Debug\net10.0\assignment8.dll
+D:\back end.net\assignment8\assignment8\bin\Debug\net10.0\assignment8.pdb
+D:\back end.net\assignment8\assignment8\obj\Debug\net10.0\assignment8.GeneratedMSBuildEditorConfig.editorconfig
+D:\back end.net\assignment8\assignment8\obj\Debug\net10.0\assignment8.AssemblyInfoInputs.cache
+D:\back end.net\assignment8\assignment8\obj\Debug\net10.0\assignment8.AssemblyInfo.cs
+D:\back end.net\assignment8\assignment8\obj\Debug\net10.0\assignment8.csproj.CoreCompileInputs.cache
+D:\back end.net\assignment8\assignment8\obj\Debug\net10.0\assignment8.dll
+D:\back end.net\assignment8\assignment8\obj\Debug\net10.0\refint\assignment8.dll
+D:\back end.net\assignment8\assignment8\obj\Debug\net10.0\assignment8.pdb
+D:\back end.net\assignment8\assignment8\obj\Debug\net10.0\assignment8.genruntimeconfig.cache
+D:\back end.net\assignment8\assignment8\obj\Debug\net10.0\ref\assignment8.dll
+D:\back end.net\assignment8\assignment8\obj\Debug\net10.0\assignme.3D0C6DF0.Up2Date

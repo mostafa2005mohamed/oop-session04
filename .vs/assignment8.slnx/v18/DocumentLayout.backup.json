@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\back end.net\\assignment8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1EB8A1-336E-4C7F-9A3A-1DF8FD1B1779}|assignment8\\assignment8.csproj|d:\\back end.net\\assignment8\\assignment8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D1EB8A1-336E-4C7F-9A3A-1DF8FD1B1779}|assignment8\\assignment8.csproj|solutionrelative:assignment8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1EB8A1-336E-4C7F-9A3A-1DF8FD1B1779}|assignment8\\assignment8.csproj|d:\\back end.net\\assignment8\\assignment8\\delivery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D1EB8A1-336E-4C7F-9A3A-1DF8FD1B1779}|assignment8\\assignment8.csproj|solutionrelative:assignment8\\delivery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1EB8A1-336E-4C7F-9A3A-1DF8FD1B1779}|assignment8\\assignment8.csproj|d:\\back end.net\\assignment8\\assignment8\\deliveryreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D1EB8A1-336E-4C7F-9A3A-1DF8FD1B1779}|assignment8\\assignment8.csproj|solutionrelative:assignment8\\deliveryreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1EB8A1-336E-4C7F-9A3A-1DF8FD1B1779}|assignment8\\assignment8.csproj|d:\\back end.net\\assignment8\\assignment8\\delivricenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D1EB8A1-336E-4C7F-9A3A-1DF8FD1B1779}|assignment8\\assignment8.csproj|solutionrelative:assignment8\\delivricenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1EB8A1-336E-4C7F-9A3A-1DF8FD1B1779}|assignment8\\assignment8.csproj|d:\\back end.net\\assignment8\\assignment8\\internationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D1EB8A1-336E-4C7F-9A3A-1DF8FD1B1779}|assignment8\\assignment8.csproj|solutionrelative:assignment8\\internationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1EB8A1-336E-4C7F-9A3A-1DF8FD1B1779}|assignment8\\assignment8.csproj|d:\\back end.net\\assignment8\\assignment8\\expressshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D1EB8A1-336E-4C7F-9A3A-1DF8FD1B1779}|assignment8\\assignment8.csproj|solutionrelative:assignment8\\expressshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1EB8A1-336E-4C7F-9A3A-1DF8FD1B1779}|assignment8\\assignment8.csproj|d:\\back end.net\\assignment8\\assignment8\\standardshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D1EB8A1-336E-4C7F-9A3A-1DF8FD1B1779}|assignment8\\assignment8.csproj|solutionrelative:assignment8\\standardshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1EB8A1-336E-4C7F-9A3A-1DF8FD1B1779}|assignment8\\assignment8.csproj|d:\\back end.net\\assignment8\\assignment8\\iinsurable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D1EB8A1-336E-4C7F-9A3A-1DF8FD1B1779}|assignment8\\assignment8.csproj|solutionrelative:assignment8\\iinsurable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1EB8A1-336E-4C7F-9A3A-1DF8FD1B1779}|assignment8\\assignment8.csproj|d:\\back end.net\\assignment8\\assignment8\\itrackable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D1EB8A1-336E-4C7F-9A3A-1DF8FD1B1779}|assignment8\\assignment8.csproj|solutionrelative:assignment8\\itrackable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1EB8A1-336E-4C7F-9A3A-1DF8FD1B1779}|assignment8\\assignment8.csproj|d:\\back end.net\\assignment8\\assignment8\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D1EB8A1-336E-4C7F-9A3A-1DF8FD1B1779}|assignment8\\assignment8.csproj|solutionrelative:assignment8\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "delivricenter.cs",
+              "DocumentMoniker": "D:\\back end.net\\assignment8\\assignment8\\delivricenter.cs",
+              "RelativeDocumentMoniker": "assignment8\\delivricenter.cs",
+              "ToolTip": "D:\\back end.net\\assignment8\\assignment8\\delivricenter.cs",
+              "RelativeToolTip": "assignment8\\delivricenter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T13:35:28.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "delivery.cs",
+              "DocumentMoniker": "D:\\back end.net\\assignment8\\assignment8\\delivery.cs",
+              "RelativeDocumentMoniker": "assignment8\\delivery.cs",
+              "ToolTip": "D:\\back end.net\\assignment8\\assignment8\\delivery.cs",
+              "RelativeToolTip": "assignment8\\delivery.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T13:30:38.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeliveryReport.cs",
+              "DocumentMoniker": "D:\\back end.net\\assignment8\\assignment8\\DeliveryReport.cs",
+              "RelativeDocumentMoniker": "assignment8\\DeliveryReport.cs",
+              "ToolTip": "D:\\back end.net\\assignment8\\assignment8\\DeliveryReport.cs",
+              "RelativeToolTip": "assignment8\\DeliveryReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T13:28:03.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\back end.net\\assignment8\\assignment8\\Program.cs",
+              "RelativeDocumentMoniker": "assignment8\\Program.cs",
+              "ToolTip": "D:\\back end.net\\assignment8\\assignment8\\Program.cs",
+              "RelativeToolTip": "assignment8\\Program.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAACEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T12:13:37.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "standardshipment.cs",
+              "DocumentMoniker": "D:\\back end.net\\assignment8\\assignment8\\standardshipment.cs",
+              "RelativeDocumentMoniker": "assignment8\\standardshipment.cs",
+              "ToolTip": "D:\\back end.net\\assignment8\\assignment8\\standardshipment.cs",
+              "RelativeToolTip": "assignment8\\standardshipment.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T12:37:16.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "expressshipment.cs",
+              "DocumentMoniker": "D:\\back end.net\\assignment8\\assignment8\\expressshipment.cs",
+              "RelativeDocumentMoniker": "assignment8\\expressshipment.cs",
+              "ToolTip": "D:\\back end.net\\assignment8\\assignment8\\expressshipment.cs",
+              "RelativeToolTip": "assignment8\\expressshipment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T12:41:14.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "internationalshipment.cs",
+              "DocumentMoniker": "D:\\back end.net\\assignment8\\assignment8\\internationalshipment.cs",
+              "RelativeDocumentMoniker": "assignment8\\internationalshipment.cs",
+              "ToolTip": "D:\\back end.net\\assignment8\\assignment8\\internationalshipment.cs",
+              "RelativeToolTip": "assignment8\\internationalshipment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T12:47:05.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IInsurable.cs",
+              "DocumentMoniker": "D:\\back end.net\\assignment8\\assignment8\\IInsurable.cs",
+              "RelativeDocumentMoniker": "assignment8\\IInsurable.cs",
+              "ToolTip": "D:\\back end.net\\assignment8\\assignment8\\IInsurable.cs",
+              "RelativeToolTip": "assignment8\\IInsurable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T13:20:41.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ITrackable.cs",
+              "DocumentMoniker": "D:\\back end.net\\assignment8\\assignment8\\ITrackable.cs",
+              "RelativeDocumentMoniker": "assignment8\\ITrackable.cs",
+              "ToolTip": "D:\\back end.net\\assignment8\\assignment8\\ITrackable.cs",
+              "RelativeToolTip": "assignment8\\ITrackable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T13:07:40.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "shipment.cs",
+              "DocumentMoniker": "D:\\back end.net\\assignment8\\assignment8\\shipment.cs",
+              "RelativeDocumentMoniker": "assignment8\\shipment.cs",
+              "ToolTip": "D:\\back end.net\\assignment8\\assignment8\\shipment.cs",
+              "RelativeToolTip": "assignment8\\shipment.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAAFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T12:29:14.871Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
